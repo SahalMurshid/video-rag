@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Dark Slate Background -->
+  <rect width="512" height="512" rx="112" fill="#0f172a"/>
+  
+  <!-- Outer AI/Data Orbit Ring -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#818cf8" stroke-width="16" stroke-dasharray="120 180" stroke-linecap="round"/>
+  
+  <!-- Inner Search Ring -->
+  <circle cx="256" cy="256" r="160" fill="none" stroke="#38bdf8" stroke-width="24" stroke-dasharray="350 150" stroke-linecap="round"/>
+  
+  <!-- Center Video Play Button -->
+  <polygon points="210,160 360,256 210,352" fill="#3b82f6" stroke="#bfdbfe" stroke-width="8" stroke-linejoin="round"/>
+</svg>

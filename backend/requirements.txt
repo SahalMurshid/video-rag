@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+chromadb
+transformers
+bitsandbytes
+accelerate
+openai-whisper
+ffmpeg-python
+Pillow
+python-multipart
+torch
+torchvision
+torchaudio

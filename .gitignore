@@ -1,0 +1,41 @@
+﻿# Environments & Secrets
+backend/venv/
+venv/
+**/venv/
+.env
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# AI Model Weights (CRITICAL)
+backend/moondream2_weights/
+moondream2_weights/
+
+# Local Databases & Storage
+backend/chroma_db_storage/
+backend/extracted_frames/
+backend/uploaded_videos/
+chroma_db_storage/
+extracted_frames/
+uploaded_videos/
+
+# Frontend (Next.js)
+frontend/node_modules/
+node_modules/
+frontend/.next/
+.next/
+
+# Media & Temporary Files
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+temp_audio.wav
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+rag_ques.txt
