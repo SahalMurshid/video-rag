@@ -5,6 +5,7 @@ A hardware-accelerated, dual-modality Retrieval-Augmented Generation (RAG) pipel
 ## Core Architecture
 
 ![System Architecture](RAG.png)
+
 This platform bridges the gap between spatial visual data and sequential audio data, heavily optimized to run on consumer hardware (under 8GB VRAM) without relying on external cloud APIs.
 
 * **Dual-Modality Ingestion:** Utilizes `ffmpeg` and local OpenAI Whisper models to extract visual frame sequences and timestamped audio transcripts simultaneously.
