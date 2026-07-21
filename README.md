@@ -2,6 +2,8 @@
 
 A hardware-accelerated, dual-modality Retrieval-Augmented Generation (RAG) pipeline designed to execute semantic queries against video files. This engine operates entirely locally, extracting and synchronizing visual frames and audio transcripts to synthesize context-aware answers using a quantized Vision-Language Model (VLM).
 
+![System Walkthrough](demo.gif)
+
 ## Core Architecture
 
 ![System Architecture](RAG.png)
